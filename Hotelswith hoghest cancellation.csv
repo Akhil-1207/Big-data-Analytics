@@ -1,0 +1,11 @@
+hotel_id,hotel_name,city,cancelled_count,total_bookings,cancellation_rate
+67,Daman Dreams,Daman,1,1,100
+59,Agartala Ambiance,Agartala,1,1,100
+39,Bengaluru Bliss,Bengaluru,1,1,100
+91,Ranchi Retreat,Ranchi,1,1,100
+95,Agartala Apex,Agartala,1,1,100
+63,Kohima Kingdom,Kohima,1,1,100
+19,Ranchi Royale,Ranchi,1,1,100
+11,Bhopal Residency,Bhopal,1,1,100
+3,Leela Palace,Bengaluru,1,1,100
+71,Jammu Joy,Jammu,1,1,100

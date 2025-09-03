@@ -1,0 +1,76 @@
+hotel_id,hotel_name,total_revenue
+5,Hyatt Regency,13500.9
+18,Shimla Serenity,12500.9
+72,Ladakh Luminary,12000.9
+54,Shimla Summit,12000.9
+90,Shimla Splendor,12000.9
+36,Ladakh Lodge,12000.9
+2,Oberoi Amarvilas,12000.75
+45,Patna Palace,11500.9
+81,Patna Pride,11500.9
+12,Raipur Royal,11000.8
+38,Mumbai Majesty,9800.45
+92,Bhubaneswar Breeze,9800.45
+56,Bhubaneswar Bliss,9800.45
+74,Mumbai Marvel,9800.45
+9,Patna Heritage,9800.45
+24,Imphal Imperial,9700.5
+69,Puducherry Palace,9600.5
+33,Puducherry Pride,9600.5
+14,Chandigarh Heights,9500.5
+65,Port Blair Panorama,9500.45
+42,Kolkata Kingdom,9400.5
+60,Imphal Infinity,9400.5
+78,Kolkata Kaleidoscope,9400.5
+96,Imphal Icon,9400.5
+29,Port Blair Pearl,9400.45
+20,Odisha Oasis,9200.45
+4,ITC Grand Chola,8800
+93,Dehradun Dynasty,8700.2
+66,Chandigarh Comfort,8700.2
+84,Raipur Radiance,8700.2
+48,Raipur Retreat,8700.2
+57,Dehradun Delight,8700.2
+97,Shillong Serenity,8600.25
+61,Shillong Shine,8600.25
+30,Chandigarh Charm,8600.2
+21,Dehradun Dreams,8500.2
+34,Srinagar Splendor,8400.25
+52,Dispur Dynasty,8400.25
+70,Srinagar Serenity,8400.25
+88,Dispur Divine,8400.25
+25,Shillong Springs,8300.25
+10,Lucknow Grand,8200.2
+16,Dispur Delight,7800
+1,Taj Mahal Palace,7500.5
+37,Delhi Darbar,6900.3
+73,Delhi Dynasty,6900.3
+64,Amaravati Aura,6800.3
+100,Amaravati Abode,6800.3
+46,Lucknow Legacy,6800.3
+28,Amaravati Apex,6800.3
+82,Lucknow Luminary,6800.3
+6,Vivanta by Taj,6700.3
+77,Hyderabad Harmony,6500.35
+41,Hyderabad Haven,6500.35
+68,Kavaratti Kingdom,6400.35
+86,Chandigarh Charm,6400.35
+50,Chandigarh Crown,6400.35
+32,Kavaratti Coral,6300.35
+13,Gandhinagar Suites,4800.35
+94,Gangtok Glory,4800.1
+58,Gangtok Gem,4800.1
+76,Chennai Crown,4800.1
+40,Chennai Charm,4800.1
+89,Goa Glow,4700.15
+53,Goa Grande,4700.15
+22,Gangtok Gateway,4700.1
+85,Gandhinagar Grandeur,4700.1
+49,Gandhinagar Glory,4700.1
+62,Aizawl Apex,4600.15
+44,Trivandrum Tranquil,4600.15
+98,Aizawl Ambiance,4600.15
+80,Trivandrum Treasure,4600.15
+26,Aizawl Aura,4500.15
+17,Panaji Paradise,4300.15
+8,Trivandrum Residency,4200.15

@@ -1,0 +1,6 @@
+booking_id,customer_id,hotel_id,location,booking_date,stay_duration,amount_spent,status,rating
+1,1,1,New Delhi,2024-01-15,3,7500.5,booked,4
+2,2,2,Mumbai,2024-02-10,5,12000.75,booked,5
+3,3,3,Bengaluru,2024-03-05,2,4500.25,cancelled,0
+4,4,4,Chennai,2024-04-20,4,8800,booked,3
+5,5,5,Hyderabad,2024-05-12,6,13500.9,booked,4
